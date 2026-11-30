@@ -1,93 +1,59 @@
-<h1 align="center">Hi, I'm Nicolás 👋</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Nicolás García Pasmiño. Software Engineer, backend, cloud and security. I build backend systems, the cloud they run on and the security around them.">
+</picture>
 
-<p align="center">
-  <strong>Software Engineer · Backend · Cloud & DevOps</strong>
+<p>
+  <a href="https://nicolas-garcia-pasmino.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nicolas-garcia-pasmino">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:nicolas.garcia.pasmino@gmail.com">nicolas.garcia.pasmino@gmail.com</a>
 </p>
 
-<p align="center">
-  Building backend systems and cloud solutions with a focus on
-  <strong>reliability, clean architecture and automation</strong>.
-</p>
+I work on the backend, the infrastructure under it and the security around it, mostly where a wrong answer costs something real: health records, money and who gets to see what. I write down why a system is built the way it is, and I'm just as clear about what it doesn't do.
+
+### Experience
+
+- **Hospital compounding pharmacy.** Sole developer of the IV-compounding module, built from scratch to sit alongside the software they already used for everything else (client code, private).
+
+### Selected work
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nicol%C3%A1s-alejandro-garc%C3%ADa-pasmi%C3%B1o-82765333b/">
-    LinkedIn
-  </a>
-  ·
-  <a href="mailto:nikolasg12000@gmail.com">
-    Email
-  </a>
+<a href="https://github.com/Nicolas-12000/Nitida"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nitida-dark.svg"><img src="assets/card-nitida-light.svg" width="48%" alt="Nítida. Multi-tenant SaaS with a chained, signed service history where any tampering is detected."></picture></a>&nbsp;<a href="https://github.com/Nicolas-12000/Pilo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pilo-dark.svg"><img src="assets/card-pilo-light.svg" width="48%" alt="PILO. AI extracts the paperwork and suggests; deterministic server rules decide the case."></picture></a>
 </p>
+<p align="center">
+<a href="https://github.com/Jonar519/DSCOPS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dscops-dark.svg"><img src="assets/card-dscops-light.svg" width="48%" alt="DSCOPS. A compiler that checks infrastructure against 10 security rules before generating it."></picture></a>&nbsp;<a href="https://pitaya-nine.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pitaya-dark.svg"><img src="assets/card-pitaya-light.svg" width="48%" alt="PITAYA. Which Facebook Ads campaigns convert, and how to split the next budget. Live demo."></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/Nicolas-12000/RedSalud-Andina"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-redsalud-andina-dark.svg"><img src="assets/card-redsalud-andina-light.svg" width="48%" alt="RedSalud Andina. A rural health network that keeps working offline, with audited reads."></picture></a>&nbsp;<a href="https://github.com/Nicolas-12000/ECOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ecos-dark.svg"><img src="assets/card-ecos-light.svg" width="48%" alt="ECOS. Early warning for vector-borne diseases, two to four weeks ahead."></picture></a>
+</p>
+
+### Where to look first
+
+If you have five minutes, these files say more than any list of skills:
+
+| Project | Open this | What it shows |
+|---|---|---|
+| **Nítida** | [Threat model](https://github.com/Nicolas-12000/Nitida/blob/main/docs/amenazas.md) · [OWASP map](https://github.com/Nicolas-12000/Nitida/blob/main/docs/owasp-top10.md) · [ADRs](https://github.com/Nicolas-12000/Nitida/tree/main/docs/decisiones) | STRIDE, and each OWASP Top 10:2025 risk mapped to a control, a test and a file. Row-Level Security per tenant. |
+| **DSCOPS** | [Live demo](https://dscops.vercel.app) · [Security rules](https://github.com/Jonar519/DSCOPS/blob/main/docs/rules.md) · [Architecture](https://github.com/Jonar519/DSCOPS/blob/main/docs/architecture.md) | LALR grammar → IR → four generators. Rules exit non-zero, so it works as a CI gate. |
+| **RedSalud Andina** | [Audit report](https://github.com/Nicolas-12000/RedSalud-Andina/blob/main/docs/audit/who-read-report.json) · [ADRs](https://github.com/Nicolas-12000/RedSalud-Andina#adrs) | Who read a record and why, as a deterministic report verified by a test. A modular monolith checked by ArchUnit. |
+| **Zignum** | [KMS deny evidence](https://github.com/Nicolas-12000/Zignum/blob/main/docs/images/Access-Denied.png) · [Repo](https://github.com/Nicolas-12000/Zignum) | A key policy that denies everyone except one Lambda, proven by a direct S3 download failing at KMS. |
+| **PITAYA** | [Live demo](https://pitaya-nine.vercel.app) · [API status](https://pitaya-nine.vercel.app/status) · [CRISP-DM](https://github.com/Nicolas-12000/PITAYA/tree/main/docs/crisp-dm) | A deployed model with a documented API, and the same quality bar (ruff, mypy, pytest) locally and in CI. |
+
+### How I work
+
+- **Decisions are written down.** 16 ADRs in Nítida, 7 in RedSalud Andina, 3 in [Rapidos](https://github.com/Nicolas-12000/Rapidos), including what I chose *not* to split.
+- **Security runs in the pipeline, not after it.** gitleaks, Trivy, CodeQL, SonarQube, ZAP, mutation tests and an SBOM in Nítida's CI.
+- **AI suggests, deterministic code decides.** In PILO the server rules own the case state; in [Volty](https://github.com/Nicolas-12000/Volty) a linear optimizer owns the schedule.
+- **Limits are documented, not hidden.** Each project says what it doesn't do yet, and why.
+
+### Stack
+
+**Backend** &nbsp; Java · Spring Boot · Python · FastAPI · Node.js<br>
+**Cloud & ops** &nbsp; AWS · Docker · Terraform · GitHub Actions · Linux<br>
+**Data** &nbsp; PostgreSQL · MySQL · Kafka · RabbitMQ · Spark<br>
+**Frontend** &nbsp; Next.js · React · TypeScript · Tailwind<br>
+**Practice** &nbsp; Modular monoliths · ADRs · Testing · OWASP
 
 ---
 
-## <img src="https://api.iconify.design/lucide:terminal.svg?color=%233b82f6" width="20" height="20" valign="middle"/> What I Build
-
-Backend systems, REST APIs and cloud-based applications.
-
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="16" height="16" valign="middle"/> <strong>Java · Spring Boot</strong>
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16" valign="middle"/> <strong>Python · Django REST Framework</strong>
-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="16" height="16" valign="middle"/> <strong>AWS · Cloud Infrastructure</strong>
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="16" height="16" valign="middle"/> <strong>CI/CD · GitHub Actions</strong>
-- <img src="https://api.iconify.design/lucide:layers.svg?color=%233b82f6" width="16" height="16" valign="middle"/> <strong>Clean Architecture · SOLID</strong>
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="16" height="16" valign="middle"/> <strong>Docker · Linux</strong>
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="16" height="16" valign="middle"/> <strong>PostgreSQL · MySQL · MongoDB</strong>
-
----
-
-## <img src="https://api.iconify.design/lucide:folder-git-2.svg?color=%233b82f6" width="20" height="20" valign="middle"/> Featured Work
-
-### ECOS — Early Warning & Observation System
-
-Open-source platform for early detection of vector-borne diseases using public health and mobility data.
-
-<strong>Focus:</strong> Python · Data · Backend · APIs
-
-→ <a href="https://github.com/Nicolas-12000/ECOS">View project</a>
-
-### Banco P2P
-
-Backend-focused financial platform centered around peer-to-peer banking operations, transactional flows and software architecture.
-
-<strong>Focus:</strong> Backend · APIs · Architecture · Security
-
-→ <a href="https://github.com/dramirezdlp99/ejercicio-banco-p2p">View project</a>
-
----
-
-## <img src="https://api.iconify.design/lucide:trending-up.svg?color=%233b82f6" width="20" height="20" valign="middle"/> Engineering Results
-
-<p align="center">
-  <strong>73%</strong> reduction in API response time
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  CI/CD pipelines under <strong>3 minutes</strong>
-</p>
-
----
-
-## <img src="https://api.iconify.design/lucide:cpu.svg?color=%233b82f6" width="20" height="20" valign="middle"/> Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,django,aws,docker,linux,postgres,mysql,mongodb,git,githubactions" />
-</p>
-
----
-
-## <img src="https://api.iconify.design/lucide:activity.svg?color=%233b82f6" width="20" height="20" valign="middle"/> GitHub Activity
-
-<p align="center">
-  <img src="./profile/stats.svg" height="165" alt="GitHub Stats"/>
-  <img src="./profile/top-langs.svg" height="165" alt="Top Languages"/>
-</p>
-
----
-
-## <img src="https://api.iconify.design/lucide:target.svg?color=%233b82f6" width="20" height="20" valign="middle"/> Currently
-
-<p align="center">
-  <strong>Cloud Architecture · DevOps · DevSecOps · Distributed Systems</strong>
-</p>
-
-<p align="center">
-  <i>Build. Automate. Measure. Improve.</i>
-</p>
+<sub>Software Engineering, Universidad Cooperativa de Colombia · Diploma in software architecture · Español nativo · English C1 · Full case studies on my <a href="https://nicolas-garcia-pasmino.vercel.app">portfolio</a></sub>
