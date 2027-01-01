@@ -33,4 +33,4 @@ Clicks and spend don't tell you which campaign deserves more money. PITAYA compa
 
 ### Does this sound familiar?
 
-Maybe your team loses hours on work a system should do, or the system you have fails when you need it most. Maybe you're looking for someone to join your team and take care of both. [Tell me what's going on](mailto:nicolas.garcia.pasmino@gmail.com), and I'll tell you honestly if I can help. I work remotely from Colombia (UTC-5), in Spanish and English (B2).
+Maybe your team loses hours on work a system should do, or the system you have fails when you need it most. Maybe you're looking for someone to join your team and take care of both. [Tell me what's going on](mailto:nicolas.garcia.pasmino@gmail.com), and I'll tell you honestly if I can help. I work remotely from Colombia (UTC-5), in Spanish (native) and English (B2).
