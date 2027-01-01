@@ -1,59 +1,38 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Nicolás García Pasmiño. Software Engineer, backend, cloud and security. I build backend systems, the cloud they run on and the security around them.">
-</picture>
+# Nicolás García Pasmiño
 
-<p>
-  <a href="https://nicolas-garcia-pasmino.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/nicolas-garcia-pasmino">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:nicolas.garcia.pasmino@gmail.com">nicolas.garcia.pasmino@gmail.com</a>
-</p>
+**Some software can't afford a bad day. That's the kind I like to build.**
 
-I work on the backend, the infrastructure under it and the security around it, mostly where a wrong answer costs something real: health records, money and who gets to see what. I write down why a system is built the way it is, and I'm just as clear about what it doesn't do.
+An IV admixture center that serves hospitals used to run on Excel. I watched how each person worked, then built their module alone and from scratch. They have used it in production since November 2026, and [this is how it went](https://nicolas-garcia-pasmino.vercel.app/en/casos/cfarma).
 
-### Experience
+I work on backend, cloud and data, and I write down why I build things the way I do, so nobody has to guess later.
 
-- **Hospital compounding pharmacy.** Sole developer of the IV-compounding module, built from scratch to sit alongside the software they already used for everything else (client code, private).
+[Portfolio](https://nicolas-garcia-pasmino.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/nicolas-garcia-pasmino) · [nicolas.garcia.pasmino@gmail.com](mailto:nicolas.garcia.pasmino@gmail.com)
 
-### Selected work
+<a href="https://github.com/Nicolas-12000/matias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-matias-dark.png"><img src="assets/hero-matias-light.png" width="100%" alt="M.A.T.I.A.S., a strength training app. Mid-workout and without signal, it already knows your next weight. Java on AWS, around 800 tests, 16 ADRs and a budget of 0 dollars."></picture></a>
 
-<p align="center">
-<a href="https://github.com/Nicolas-12000/Nitida"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nitida-dark.svg"><img src="assets/card-nitida-light.svg" width="48%" alt="Nítida. Multi-tenant SaaS with a chained, signed service history where any tampering is detected."></picture></a>&nbsp;<a href="https://github.com/Nicolas-12000/Pilo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pilo-dark.svg"><img src="assets/card-pilo-light.svg" width="48%" alt="PILO. AI extracts the paperwork and suggests; deterministic server rules decide the case."></picture></a>
-</p>
-<p align="center">
-<a href="https://github.com/Jonar519/DSCOPS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dscops-dark.svg"><img src="assets/card-dscops-light.svg" width="48%" alt="DSCOPS. A compiler that checks infrastructure against 10 security rules before generating it."></picture></a>&nbsp;<a href="https://pitaya-nine.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pitaya-dark.svg"><img src="assets/card-pitaya-light.svg" width="48%" alt="PITAYA. Which Facebook Ads campaigns convert, and how to split the next budget. Live demo."></picture></a>
-</p>
-<p align="center">
-<a href="https://github.com/Nicolas-12000/RedSalud-Andina"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-redsalud-andina-dark.svg"><img src="assets/card-redsalud-andina-light.svg" width="48%" alt="RedSalud Andina. A rural health network that keeps working offline, with audited reads."></picture></a>&nbsp;<a href="https://github.com/Nicolas-12000/ECOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ecos-dark.svg"><img src="assets/card-ecos-light.svg" width="48%" alt="ECOS. Early warning for vector-borne diseases, two to four weeks ahead."></picture></a>
-</p>
+I kept forgetting what I lifted last week, in a gym where the signal always fails. So the phone works on its own and syncs later, and the API takes retries without saving a set twice. Syncing a set went from five queries to two, and a test counts them. It turns itself off before it can cost a dollar. **Java 21 and Spring Boot on AWS Lambda and Aurora DSQL.**
 
-### Where to look first
+[Case study](https://nicolas-garcia-pasmino.vercel.app/en/casos/matias) · [Code](https://github.com/Nicolas-12000/matias) · [Decisions](https://github.com/Nicolas-12000/matias/tree/main/docs/adr) · [Measurements](https://github.com/Nicolas-12000/matias/blob/main/docs/architecture.md)
 
-If you have five minutes, these files say more than any list of skills:
+<a href="https://github.com/Nicolas-12000/PITAYA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-pitaya-dark.png"><img src="assets/hero-pitaya-light.png" width="100%" alt="PITAYA, which compares three Facebook Ads campaigns to show where the next dollar should go. FastAPI, scikit-learn and CRISP-DM."></picture></a>
 
-| Project | Open this | What it shows |
-|---|---|---|
-| **Nítida** | [Threat model](https://github.com/Nicolas-12000/Nitida/blob/main/docs/amenazas.md) · [OWASP map](https://github.com/Nicolas-12000/Nitida/blob/main/docs/owasp-top10.md) · [ADRs](https://github.com/Nicolas-12000/Nitida/tree/main/docs/decisiones) | STRIDE, and each OWASP Top 10:2025 risk mapped to a control, a test and a file. Row-Level Security per tenant. |
-| **DSCOPS** | [Live demo](https://dscops.vercel.app) · [Security rules](https://github.com/Jonar519/DSCOPS/blob/main/docs/rules.md) · [Architecture](https://github.com/Jonar519/DSCOPS/blob/main/docs/architecture.md) | LALR grammar → IR → four generators. Rules exit non-zero, so it works as a CI gate. |
-| **RedSalud Andina** | [Audit report](https://github.com/Nicolas-12000/RedSalud-Andina/blob/main/docs/audit/who-read-report.json) · [ADRs](https://github.com/Nicolas-12000/RedSalud-Andina#adrs) | Who read a record and why, as a deterministic report verified by a test. A modular monolith checked by ArchUnit. |
-| **Zignum** | [KMS deny evidence](https://github.com/Nicolas-12000/Zignum/blob/main/docs/images/Access-Denied.png) · [Repo](https://github.com/Nicolas-12000/Zignum) | A key policy that denies everyone except one Lambda, proven by a direct S3 download failing at KMS. |
-| **PITAYA** | [Live demo](https://pitaya-nine.vercel.app) · [API status](https://pitaya-nine.vercel.app/status) · [CRISP-DM](https://github.com/Nicolas-12000/PITAYA/tree/main/docs/crisp-dm) | A deployed model with a documented API, and the same quality bar (ruff, mypy, pytest) locally and in CI. |
+Clicks and spend don't tell you which campaign deserves more money. PITAYA compares five models, before launch and while the ads run. In that second case, logistic regression won with a test ROC-AUC of 0.64 against 0.54 for the baseline. I left out the variable that gave the model the answer, even though the score would have looked better. **Python, FastAPI and scikit-learn.** Built by a team of two, where I did the backend and the base of the frontend.
 
-### How I work
+[Open the app](https://pitaya-nine.vercel.app) · [Code](https://github.com/Nicolas-12000/PITAYA) · [Methodology](https://github.com/Nicolas-12000/PITAYA/tree/main/docs/crisp-dm)
 
-- **Decisions are written down.** 16 ADRs in Nítida, 7 in RedSalud Andina, 3 in [Rapidos](https://github.com/Nicolas-12000/Rapidos), including what I chose *not* to split.
-- **Security runs in the pipeline, not after it.** gitleaks, Trivy, CodeQL, SonarQube, ZAP, mutation tests and an SBOM in Nítida's CI.
-- **AI suggests, deterministic code decides.** In PILO the server rules own the case state; in [Volty](https://github.com/Nicolas-12000/Volty) a linear optimizer owns the schedule.
-- **Limits are documented, not hidden.** Each project says what it doesn't do yet, and why.
+### More to read
 
-### Stack
+| Project | Start here |
+|---|---|
+| **Nítida**, a service history nobody can alter unnoticed | [Threat model](https://github.com/Nicolas-12000/Nitida/blob/main/docs/amenazas.md) and [OWASP map](https://github.com/Nicolas-12000/Nitida/blob/main/docs/owasp-top10.md) |
+| **DSCOPS**, a compiler with 10 security rules for infrastructure | [Rules](https://github.com/Jonar519/DSCOPS/blob/main/docs/rules.md) and [app](https://dscops.vercel.app) |
+| **PILO**, where AI suggests and server rules decide | [Deployment with OIDC](https://github.com/Nicolas-12000/Pilo/blob/main/.github/workflows/deploy-aws.yml) |
+| **RedSalud Andina**, a rural health backend with audited reads | [Audit report](https://github.com/Nicolas-12000/RedSalud-Andina/blob/main/docs/audit/who-read-report.json) |
 
-**Backend** &nbsp; Java · Spring Boot · Python · FastAPI · Node.js<br>
-**Cloud & ops** &nbsp; AWS · Docker · Terraform · GitHub Actions · Linux<br>
-**Data** &nbsp; PostgreSQL · MySQL · Kafka · RabbitMQ · Spark<br>
-**Frontend** &nbsp; Next.js · React · TypeScript · Tailwind<br>
-**Practice** &nbsp; Modular monoliths · ADRs · Testing · OWASP
+### Tools
 
----
+Java, Spring Boot, Python, FastAPI, NestJS, TypeScript and SQL. PostgreSQL, MySQL, pandas and scikit-learn. AWS, Terraform, Docker and GitHub Actions.
 
-<sub>Software Engineering, Universidad Cooperativa de Colombia · Diploma in software architecture · Español nativo · English C1 · Full case studies on my <a href="https://nicolas-garcia-pasmino.vercel.app">portfolio</a></sub>
+### Does this sound like what you need?
+
+If you have a process still living in Excel, or a system that has to hold up on its worst day, [write to me](mailto:nicolas.garcia.pasmino@gmail.com). I work remotely from Pasto, Colombia (UTC-5), in Spanish and English (B2).
