@@ -12,7 +12,7 @@ I work on backend architecture, cloud and DevSecOps. Security goes in with the f
 
 I kept forgetting what I lifted last week, in a gym where the signal always fails. So the phone works on its own and syncs later, and the API takes retries without saving a set twice. Syncing a set went from five queries to two, and a test counts them. It turns itself off before it can cost a dollar. **Java 21 and Spring Boot on AWS Lambda and Aurora DSQL.**
 
-[Open the app](https://matias.amplify.app/app) (no account needed) · [Case study](https://nicolas-garcia-pasmino.vercel.app/en/casos/matias) · [Code](https://github.com/Nicolas-12000/matias) · [Decisions](https://github.com/Nicolas-12000/matias/tree/main/docs/adr) · [Measurements](https://github.com/Nicolas-12000/matias/blob/main/docs/architecture.md)
+[Case study](https://nicolas-garcia-pasmino.vercel.app/en/casos/matias) · [Code](https://github.com/Nicolas-12000/matias) · [Decisions](https://github.com/Nicolas-12000/matias/tree/main/docs/adr) · [Measurements](https://github.com/Nicolas-12000/matias/blob/main/docs/architecture.md)
 
 <a href="https://github.com/Nicolas-12000/PITAYA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-pitaya-dark.png"><img src="assets/hero-pitaya-light.png" width="100%" alt="PITAYA, which compares three Facebook Ads campaigns to show where the next dollar should go. FastAPI, scikit-learn and CRISP-DM."></picture></a>
 
