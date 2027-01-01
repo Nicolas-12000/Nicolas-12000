@@ -29,7 +29,7 @@ Clicks and spend don't tell you which campaign deserves more money. PITAYA compa
 | **DevSecOps** | Automated checks on every change, and an API that is attacked on purpose every day | [Nítida's pipeline](https://github.com/Nicolas-12000/Nitida/blob/main/.github/workflows/ci.yml) and [M.A.T.I.A.S.' daily scan](https://github.com/Nicolas-12000/matias/blob/main/.github/workflows/api-security.yml) |
 | **Cloud and DevOps** | Infrastructure as code, deployed without stored keys | [PILO's Terraform](https://github.com/Nicolas-12000/Pilo/tree/main/infra/terraform) and [deployment with OIDC](https://github.com/Nicolas-12000/Pilo/blob/main/.github/workflows/deploy-aws.yml) |
 
-<sub>Java · Spring Boot · Python · FastAPI · NestJS · TypeScript · PostgreSQL · MySQL · AWS · Terraform · Docker · GitHub Actions</sub>
+<sub>Java · Spring Boot · Python · FastAPI · TypeScript · PostgreSQL · MySQL · AWS · Terraform · Docker · GitHub Actions</sub>
 
 ### Does this sound familiar?
 
