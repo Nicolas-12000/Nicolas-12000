@@ -1,4 +1,4 @@
-# Nicolás Alejandro García Pasmiño
+# Nicolás García Pasmiño
 
 **Some software can't afford a bad day. That's the kind I like to build.**
 
