@@ -33,4 +33,4 @@ Clicks and spend don't tell you which campaign deserves more money. PITAYA compa
 
 ### Does this sound like what you need?
 
-If you have a process still living in Excel, or a system that has to hold up on its worst day, [write to me](mailto:nicolas.garcia.pasmino@gmail.com). I work remotely from Pasto, Colombia (UTC-5), in Spanish and English (B2).
+Maybe your team loses hours on work a system should do, or the system you have fails when you need it most. Maybe you have an idea and nobody to build it. [Tell me what's going on](mailto:nicolas.garcia.pasmino@gmail.com), and I'll tell you honestly if I can help. I work remotely from Colombia, in Spanish and English (B2).
